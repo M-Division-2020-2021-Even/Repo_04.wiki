@@ -17,3 +17,4 @@
 |15.|What should be the length of fishing Rod ?|4-6 feet||Yes||
 |16.|what should be the ideal weight ?|500-800 gms||Yes||
 |17.|What should be the handle length ?|22-26 cm||Yes||
+|18.|What is the estimated cost range ?|RS. 2,000-RS. 4,000||Yes||
