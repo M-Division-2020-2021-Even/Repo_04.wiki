@@ -16,7 +16,7 @@
 |14.|Is this machine used only for catching fishes or any other animals too?|the machine should catch only fishes|||yes|
 |15.|What should be the length of fishing Rod ?|4-6 feet||Yes||
 |16.|what should be the ideal weight ?|500-800 gms||Yes||
-|17.|What should be the handle length ?|22-26 cm||Yes||
-|18.|What is the estimated cost range ?|RS. 2,000-RS. 4,000||Yes||
-|19.|What should be the colour ?|Multicolour |Yes|||
+|17.|What should be the colour ?|Multicolour |Yes|||
+|18.|What should be the handle length ?|22-26 cm||Yes||
+|19.|What is the estimated cost range ?|RS. 2,000-RS. 4,000||Yes||
 |20.|Material type to be used ?|Plastic|Yes|||
