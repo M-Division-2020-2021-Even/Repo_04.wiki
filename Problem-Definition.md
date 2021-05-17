@@ -7,7 +7,7 @@
 |5.|What is the speed at which it is thrown?|||Yes||
 |6.|Is it children-friendly?|People above 10 years can use it|Yes|||
 |7.|How long does it last in one working?|||Yes||
-|8.|How steps are there before it starts working?||||Yes|
+|8.|How many steps are there before it starts working?||||Yes|
 |9.|Do we need to assemble it before using it?|No, it is automated|||Yes|
 |10.|Does it have any recoil effect?|No, it is user-friendly|||Yes| 
 
