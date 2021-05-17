@@ -9,5 +9,5 @@
 |7.|How long does it last in one working?|||Yes||
 |8.|How steps are there before it starts working?||||Yes|
 |9.|Do we need to assemble it before using it?|No, it is automated|||Yes|
-|10.|Does have any recoil effect?|No, it is user-friendly|||Yes| 
+|10.|Does it have any recoil effect?|No, it is user-friendly|||Yes| 
 
