@@ -18,3 +18,4 @@
 |16.|what should be the ideal weight ?|500-800 gms||Yes||
 |17.|What should be the handle length ?|22-26 cm||Yes||
 |18.|What is the estimated cost range ?|RS. 2,000-RS. 4,000||Yes||
+|19.|What should be the colour ?|Multicolour |Yes|||
