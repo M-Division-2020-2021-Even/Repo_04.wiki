@@ -10,4 +10,7 @@
 |8.|How many steps are there before it starts working?||||Yes|
 |9.|Do we need to assemble it before using it?|No, it is automated|||Yes|
 |10.|Does it have any recoil effect?|No, it is user-friendly|||Yes| 
-
+|11.|How the machine should be?|It should be automatic,easy to operate,multifunctional,etc..|yes|
+|12.|Which angel the machine should have?|It should be suitable for long angel of hook usage|||yes|
+|13.|What type of machine do you want?|Laminating machine/water-cooled machine|yes|
+|14.|Is this machine used only for catching fishes or any other animals too?|the machine should catch only fishes|||yes|
