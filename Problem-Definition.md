@@ -5,3 +5,8 @@
 |3.|Do we need to charge it?||||Yes|
 |4.|Is there any limitation on size of the fish?|It can catch fishes upto size 20 inches||Yes||
 |5.|What is the speed at which it is thrown?|||Yes||
+|6.|Is it children-friendly?|People above 10 years can use it|Yes|||
+|7.|How long does it last in one working?|||Yes||
+|8.|How steps are there before it starts working?||||Yes|
+|9.|
+
