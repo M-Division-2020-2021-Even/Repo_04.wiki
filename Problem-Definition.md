@@ -16,3 +16,4 @@
 |14.|Is this machine used only for catching fishes or any other animals too?|the machine should catch only fishes|||yes|
 |15.|What should be the length of fishing Rod ?|4-6 feet||Yes||
 |16.|what should be the ideal weight ?|500-800 gms||Yes||
+|17.|What should be the handle length ?|22-26 cm||Yes||
