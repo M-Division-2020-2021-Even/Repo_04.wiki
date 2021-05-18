@@ -9,9 +9,9 @@ Information Collected by various sources
 |2|Motor holder  |    |Yes   | Work together with shooting motor holder to clamp the motor in place and minimized the vibration of the motors during operation. Ensure the motors securely locked at one position  |https://icare-icarus.3dcartstores.com/AXI-Motor-Holder_p_738.html  |
 |3|Shooting motor holder|    | Yes  |Securely lock the motors in place   |https://images.app.goo.gl/786DnatEQdq7gv6g6  |
 |4|Motor    | Yes   |   | DC operated motor. Linked with motor driver to control the on and off of the motors  | https://images.app.goo.gl/qcRJjNq5pjMqncDw5 |
-|5|  Tube  |    |   |   |  |
-|6|    |    |   |   |  |
-|7|    |    |   |   |  |
-|8|    |    |   |   |  |
-|9|    |    |   |   |  |
-|10|    |    |   |   |  |
+|5|  Tube  |    | Yes  | Channel the inserted object from the basket to the connector  |https://www.tradeindia.com/products/4-inch-pvc-pipe-c5393152.html  |
+|6|Feeder disc    | Yes   |   | Attached to steeper motor to control the feeding rate which will determine the frequency of hook launched.  |https://www.tigerchef.com/nemco-56014-feeder-disc-set-with.html  |
+|7|Stepper motor    |   Yes |   | Rotate the feeder disc  | http://elekzone.com/index.php?route=product/product&product_id=87&search=stepper+motor |
+|8| Support   |    | Yes  |Support Act as the base for the launcher to stand, It works with holder to clamp the launcher   |https://images.app.goo.gl/5MAUaiv3B2xXhyaPA  |
+|9|  Shooting wheel  |  Yes  |  | Rotated by motor to produce centrifugal force thus forcing the object out from the shooting barrel  |https://www.indiamart.com/proddetail/shot-blasting-bare-wheel-10122588655.html  |
+|10|   Casing and covering |    |Yes   | To cover the electronic components of the launcher  |https://images.app.goo.gl/ahfHnTL4TC6f2nKeA  |
