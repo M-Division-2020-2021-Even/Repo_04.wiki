@@ -1,7 +1,6 @@
 # LAUNCHING DEVICE
 ## INTRODUCTION
-Launching device is a device whose purpose is to launch or throw objects accurately into a flight path as rapidly as the situation demands.
-It acknowledges speed, safety, reliability and compatibility. Its basic functions are loading, control and launching.
+Launching device is a device whose purpose is to launch or throw objects accurately into a flight path as rapidly as the situation demands. It acknowledges speed, safety, reliability and compatibility. Its basic functions are loading, control and launching.
 ## PRINCIPLES OR TECHNIQUES
 ### Projectile-Launching:
 Projectile motion is the motion of an object thrown or projected into the air, subject to only the acceleration of gravity. The motion of falling objects, as covered in Problem-Solving Basics for One-Dimensional Kinematics, is a simple one-dimensional type of projectile motion in which there is no horizontal movement. In this section, we consider two-dimensional projectile motion, such as that of a football or other object for which air resistance is negligible.
@@ -42,12 +41,12 @@ A trebuchet is a battle machine used in the Middle Ages to throw heavy payloads 
 ![Free-Fall](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1nR-slNSNcsCpASgwf7unnw2CAmmXCT0CKw&usqp=CAU)
  ## REFERENCE
 ### Web Pages
-https://fas.org/man/dod-101/navy/docs/fun/part17.htm 
-https://en.wikipedia.org/wiki/Catapult#:~:text=A%20catapult%20is%20a%20ballistic,ancient%20and%20medieval%20siege%20engines. 
-https://www.real-world-physics-problems.com/trebuchet-physics.html 
-https://en.wikipedia.org/wiki/Toy_gun
- ### Book/Journal
-Gurstelle, William (2004) , The art of the catapult: build Greek ballista, Roman onagers, English trebuchets, and more ancient artillery 
-Yagi, Jon J. "Internal Ballistics of Weapon Launching Systems." Naval Engineers Journal, Vol. 95, No. 3, May 1983, pp. 178-91. 
+> https://fas.org/man/dod-101/navy/docs/fun/part17.htm <br>
+> https://en.wikipedia.org/wiki/Catapult#:~:text=A%20catapult%20is%20a%20ballistic,ancient%20and%20medieval%20siege%20engines. <br>
+> https://www.real-world-physics-problems.com/trebuchet-physics.html <br>
+> https://en.wikipedia.org/wiki/Toy_gun
+### Book/Journal
+> Gurstelle, William (2004) , The art of the catapult: build Greek ballista, Roman onagers, English trebuchets, and more ancient artillery <br>
+> Yagi, Jon J. "Internal Ballistics of Weapon Launching Systems." Naval Engineers Journal, Vol. 95, No. 3, May 1983, pp. 178-91. 
 
  
