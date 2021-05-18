@@ -1,2 +1,6 @@
 # LAUNCHING TOY
 ## PRINCIPLES OR TECHNIQUES FOR SOLVING THE PROBLEM
+
+Information Collected by various sources
+
+|SL.NO|
